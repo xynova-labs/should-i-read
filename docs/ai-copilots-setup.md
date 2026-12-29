@@ -15,7 +15,7 @@ That runs [`scripts/wire-cursor-skills.sh`](../scripts/wire-cursor-skills.sh), w
    - `pimalaya-ecosystem` → `../../ai-copilots/skills/pimalaya-ecosystem`
 2. Optionally links **strop** skills when `github.com/behaviorengineering/strop` is in your module cache (machine-local absolute paths; gitignored).
 
-Shared pack skills (golang-quality, operator-config, etc.) come from the **cursor-packs** Cursor plugin (Customize). Install it on each machine; do not symlink pack content into this repo (see `.cursor/packs/plugin-mode`).
+Shared pack skills (golang-quality, operator-config, etc.) come from the **cursor-packs** Cursor plugin (Customize). Install it on each machine; do not symlink pack content into this repo.
 
 Host overlays stay as real files under `.cursor/rules/` (for example `architecture.mdc`, `pimalaya-ecosystem.mdc`).
 
