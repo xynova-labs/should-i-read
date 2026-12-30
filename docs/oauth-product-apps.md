@@ -15,7 +15,7 @@ not run a cloud token broker.
    `internal/oauthcred` (never commit live secrets to git)
 4. `should-i-read configure` (or advanced `setup`) BYO paste / guided DIY
 
-Host config loading uses [operatorconfig](https://github.com/behaviorengineering/operatorconfig) for path discovery, init, and secret hops 1–2.
+Host config loading uses [operatorconfig](https://github.com/xynova-engineering/operatorconfig) for path discovery, init, and secret hops 1–2.
 
 Inspect redacted status: `./bin/should-i-read config show` or configure summary.
 
