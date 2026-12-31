@@ -8,7 +8,7 @@ This host is the should-i-read operator CLI (mail sync + pimdir + Polypus). Huma
 
 **CONSTRAINT:** `go tool task build` compiles the host Go CLI only. It does **not** install the mail sync dependency or start Polypus.
 
-Before `go tool task mail:readiness` / `go tool task mail:sync` on a machine, agents MUST follow (or confirm already done) the sequence in [`ai-copilots/skills/should-i-read-operator/SKILL.md`](ai-copilots/skills/should-i-read-operator/SKILL.md) and [`docs/pimalaya-setup.md`](docs/pimalaya-setup.md):
+Before `go tool task mail:readiness` / `go tool task mail:sync` on a machine, agents MUST follow (or confirm already done) the sequence in [`.agents/skills/should-i-read-operator/SKILL.md`](.agents/skills/should-i-read-operator/SKILL.md) and [`docs/pimalaya-setup.md`](docs/pimalaya-setup.md):
 
 ```bash
 go tool task build && go tool task init
@@ -45,19 +45,19 @@ MUST NOT tell operators to run bare `neverest` or add `~/.cargo/bin` to PATH for
 3. [`.cursor/skills/operator-config/SKILL.md`](.cursor/skills/operator-config/SKILL.md) (XDG config + secrets pattern)
 4. [`github.com/behaviorengineering/operatorconfig`](https://github.com/xynova-engineering/operatorconfig) via [`internal/config`](internal/config) and [`internal/secret`](internal/secret) (env → keyring → optional SOPS; `secrets:` list in config drives load-time resolve, same pattern as polypus-local / Polypus `serve`)
 5. [`docs/pimalaya-setup.md`](docs/pimalaya-setup.md) (operator path: mail sync, pim, token brokers)
-6. [`ai-copilots/skills/should-i-read-operator/SKILL.md`](ai-copilots/skills/should-i-read-operator/SKILL.md) (init, configure hub, polypus check)
-7. [`ai-copilots/skills/host-classify-store/SKILL.md`](ai-copilots/skills/host-classify-store/SKILL.md) (classify ledger) and [`ai-copilots/skills/hoststore-sqlite/SKILL.md`](ai-copilots/skills/hoststore-sqlite/SKILL.md) (modernc + golang-migrate)
-8. [`ai-copilots/skills/pimalaya-ecosystem/SKILL.md`](ai-copilots/skills/pimalaya-ecosystem/SKILL.md) and [`docs/pimalaya-ecosystem/INDEX.md`](docs/pimalaya-ecosystem/INDEX.md) (ecosystem index)
+6. [`.agents/skills/should-i-read-operator/SKILL.md`](.agents/skills/should-i-read-operator/SKILL.md) (init, configure hub, polypus check)
+7. [`.agents/skills/host-classify-store/SKILL.md`](.agents/skills/host-classify-store/SKILL.md) (classify ledger) and [`.agents/skills/hoststore-sqlite/SKILL.md`](.agents/skills/hoststore-sqlite/SKILL.md) (modernc + golang-migrate)
+8. [`.agents/skills/pimalaya-ecosystem/SKILL.md`](.agents/skills/pimalaya-ecosystem/SKILL.md) and [`docs/pimalaya-ecosystem/INDEX.md`](docs/pimalaya-ecosystem/INDEX.md) (ecosystem index)
 9. [`docs/oauth-product-apps.md`](docs/oauth-product-apps.md) (product-owned OAuth apps vs BYO)
 10. [`docs/ai-provider-seam.md`](docs/ai-provider-seam.md) (Polypus-only AI)
-11. **strop** (`github.com/behaviorengineering/strop`): run that module's `ai-copilots/BOOTSTRAP.md` wire phase (or host `ai-copilots/BOOTSTRAP.md` strop block) for `strop-*` skills before JobRunner work
+11. **strop** (`github.com/behaviorengineering/strop`): run `go tool task wire-ai-copilots` for `strop-*` skills before JobRunner work
 12. **olly** (`github.com/behaviorengineering/olly`): CLI telemetry via `internal/cli/telemetry.go` (failure dumps under `logs/failures`)
 
 ## Wire Cursor discovery
 
-Canonical operator skill lives under `ai-copilots/`. After clone or pull, run `go tool task wire-ai-copilots` (or [`scripts/wire-cursor-skills.sh`](scripts/wire-cursor-skills.sh)). Human notes: [`docs/ai-copilots-setup.md`](docs/ai-copilots-setup.md). Agents may also execute [`ai-copilots/BOOTSTRAP.md`](ai-copilots/BOOTSTRAP.md) in **wire mode** (phases 0 → 2 → 3).
+Canonical operator skill lives under `.agents/`. After clone or pull, run `go tool task wire-ai-copilots` (or [`scripts/wire-cursor-skills.sh`](scripts/wire-cursor-skills.sh)). Human notes: [`docs/ai-copilots-setup.md`](docs/ai-copilots-setup.md). Agents may also execute [`.agents/BOOTSTRAP.md`](.agents/BOOTSTRAP.md) in **wire mode** (phases 0 → 2 → 3).
 
-For operatorconfig library skills, resolve the module with `go list -m -f '{{.Dir}}' github.com/behaviorengineering/operatorconfig` and execute that tree's `ai-copilots/BOOTSTRAP.md` (same as [polypus-local](https://gitlab.com/xynova/polypus-local) AGENTS).
+For operatorconfig library skills, resolve the module with `go list -m -f '{{.Dir}}' github.com/behaviorengineering/operatorconfig` and follow the `AGENTS.md` there (same as [polypus-local](https://gitlab.com/xynova/polypus-local) AGENTS).
 
-MUST keep Cursor links pointing at this repo's `ai-copilots/` tree.
+MUST keep Cursor links pointing at this repo's `.agents/` tree.
 MUST NOT copy skill bodies into `.cursor/skills/` unless symlinks fail and the user approves.

@@ -1,4 +1,4 @@
-# should-i-read ai-copilots
+# should-i-read skills for AI agents
 
 Operator agent pack for this host module.
 
@@ -6,7 +6,7 @@ Canonical source lives here. Wiring into Cursor (and optional other IDEs) is don
 
 **Minimal prompt:**
 
-> Wire should-i-read ai-copilots using BOOTSTRAP.md
+> Link the should-i-read skills using BOOTSTRAP.md
 
 **Skills:**
 

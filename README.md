@@ -10,8 +10,8 @@ Host Go CLI for local inbox triage: **mail sync + pimdir**, **Polypus** as the o
 | [`docs/pimalaya-setup.md`](docs/pimalaya-setup.md) | Operator path (configure hub, tokens, day-2 sync) |
 | [`docs/`](docs/) | Polypus seam, report-only eval, ecosystem index |
 | [`config/`](config/) | Example YAML / env (no secrets) |
-| [`AGENTS.md`](AGENTS.md) | Agent entry: load order into ai-copilots |
-| [`ai-copilots/`](ai-copilots/) | Canonical operator skill + BOOTSTRAP |
+| [`AGENTS.md`](AGENTS.md) | Agent entry: load order into the skills |
+| [`.agents/`](.agents/) | Canonical operator skill + BOOTSTRAP |
 
 Agents start at [`AGENTS.md`](AGENTS.md). Operator settings: `~/.config/should-i-read/config.yaml` (`go tool task init`). Polypus: `POLYPUS_BASE_URL` / `polypus.base_url` in config (see `should-i-read config bump` / [`docs/ai-provider-seam.md`](docs/ai-provider-seam.md)).
 

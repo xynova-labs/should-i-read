@@ -2,7 +2,7 @@
 
 Host-owned context pack for designing should-i-read mail storage and CLI orchestration. Upstream map: [pimalaya.org/ecosystem](https://pimalaya.org/ecosystem). Local evidence: shallow clones under `tmp/pimalaya/` (gitignored).
 
-**Load first:** requestable rule `.cursor/rules/pimalaya-ecosystem.mdc` and skill `ai-copilots/skills/pimalaya-ecosystem/SKILL.md`.
+**Load first:** requestable rule `.cursor/rules/pimalaya-ecosystem.mdc` and skill `.agents/skills/pimalaya-ecosystem/SKILL.md`.
 
 **Product architecture draft:** [architecture.md](architecture.md). **Go host tool contract:** [integration.md](integration.md).
 
