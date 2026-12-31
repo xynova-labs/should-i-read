@@ -29,7 +29,7 @@ func agentOperatingGuide(w io.Writer) {
 	writeln(w, "")
 	writeln(w, "AGENT OPERATING GUIDE")
 	writeln(w, "  AGENTS.md")
-	writeln(w, "  ai-copilots/skills/should-i-read-operator/SKILL.md")
+	writeln(w, "  .agents/skills/should-i-read-operator/SKILL.md")
 	writeln(w, "")
 	writeln(w, "COMMANDS BY RISK")
 	writeln(w, "  Read-only")

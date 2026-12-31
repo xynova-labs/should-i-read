@@ -47,7 +47,7 @@ Entry: [docs/pimalaya-ecosystem/INDEX.md](../../docs/pimalaya-ecosystem/INDEX.md
 | INDEX exists | `test -f docs/pimalaya-ecosystem/INDEX.md` | file present | STOP, run ecosystem index slice |
 | Tier A clones | `test -d tmp/pimalaya/pimdir` etc. | dirs present | run `reference.md` clone script |
 | tmp ignored | `git check-ignore -v tmp/pimalaya/himalaya` | ignored | do not commit clones |
-| Skill wired | `test -f .cursor/skills/pimalaya-ecosystem/SKILL.md` | resolves | run `ai-copilots/BOOTSTRAP.md` Phase 2 |
+| Skill wired | `test -f .cursor/skills/pimalaya-ecosystem/SKILL.md` | resolves | run `.agents/BOOTSTRAP.md` Phase 2 |
 
 ## CORRECT
 

@@ -1,6 +1,6 @@
 # AI copilots and Cursor skill wiring
 
-Canonical operator content lives under [`ai-copilots/`](../ai-copilots/). Cursor reads skills from [`.cursor/skills/`](../.cursor/skills/) via symlinks.
+Canonical operator content lives under [`.agents/`](../.agents/). Cursor and Codex read it themselves. Claude Code finds each skill through a link in [`.claude/skills/`](../.claude/skills/).
 
 ## After clone or pull
 
@@ -11,8 +11,8 @@ go tool task wire-ai-copilots
 That runs [`scripts/wire-cursor-skills.sh`](../scripts/wire-cursor-skills.sh), which:
 
 1. Links **host** skills with **relative** paths (safe to commit):
-   - `should-i-read-operator` → `../../ai-copilots/skills/should-i-read-operator`
-   - `pimalaya-ecosystem` → `../../ai-copilots/skills/pimalaya-ecosystem`
+   - `should-i-read-operator` → `../../.agents/skills/should-i-read-operator`
+   - `pimalaya-ecosystem` → `../../.agents/skills/pimalaya-ecosystem`
 2. Optionally links **strop** skills when `github.com/behaviorengineering/strop` is in your module cache (machine-local absolute paths; gitignored).
 
 Shared pack skills (golang-quality, operator-config, etc.) come from the **cursor-packs** Cursor plugin (Customize). Install it on each machine; do not symlink pack content into this repo.
@@ -51,6 +51,6 @@ STROP_MOD=/path/to/strop go tool task wire-ai-copilots
 
 ## Agents
 
-Full wire contract: [`ai-copilots/BOOTSTRAP.md`](../ai-copilots/BOOTSTRAP.md). Entry load order: [`AGENTS.md`](../AGENTS.md).
+Full wire contract: [`.agents/BOOTSTRAP.md`](../.agents/BOOTSTRAP.md). Entry load order: [`AGENTS.md`](../AGENTS.md).
 
 MUST NOT copy skill bodies into `.cursor/skills/` unless symlinks fail and you explicitly approve a copy fallback.

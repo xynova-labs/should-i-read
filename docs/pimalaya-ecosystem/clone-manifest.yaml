@@ -1,5 +1,5 @@
 # Deterministic shallow-clone list for local evidence under tmp/pimalaya/.
-# Host-owned; see ai-copilots/skills/pimalaya-ecosystem/reference.md for refresh.
+# Host-owned; see .agents/skills/pimalaya-ecosystem/reference.md for refresh.
 org: https://github.com/pimalaya
 default_depth: 1
 root: tmp/pimalaya

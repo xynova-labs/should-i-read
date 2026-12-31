@@ -19,6 +19,10 @@ bin/*
 .cursor/skills/strop-orchestration
 .cursor/skills/strop-human-review
 .cursor/skills/inference-pace
+.claude/skills/strop-pipeline-pattern
+.claude/skills/strop-orchestration
+.claude/skills/strop-human-review
+.claude/skills/inference-pace
 
 # OS / editor
 .DS_Store
