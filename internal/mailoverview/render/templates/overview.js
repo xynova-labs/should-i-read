@@ -2427,7 +2427,7 @@
         if (cartJob.busy || cartJob.status === "applying") {
           return;
         }
-        refreshJob(cartCountNow());
+        void refreshJob(cartCountNow());
       }, 2000);
     }
 
@@ -2449,10 +2449,10 @@
             cartJob.last = body.job;
             showCartJob(body.job);
             updateCartJobButtons(body.job, cartCountNow());
-            refreshActioned();
+            void refreshActioned();
             if (body.job.status !== "applying") {
               stopCartJobPoll();
-              refreshCart().then(function () {
+              void refreshCart().then(function () {
                 resolve(body.job);
               });
             }
@@ -2735,7 +2735,9 @@
           extra.push(k);
         }
       }
-      extra.sort();
+      extra.sort(function (a, b) {
+        return a.localeCompare(b);
+      });
       for (var e = 0; e < extra.length; e++) {
         outcomeItems.push({ label: extra[e], count: outcomes[extra[e]] });
       }
@@ -3241,12 +3243,12 @@
       }
       if (on) {
         if (stageTab === "trash") {
-          refreshCart();
+          void refreshCart();
           startCartLinePoll();
           writeNav({ side: "trash" });
         } else {
           stopCartLinePoll();
-          refreshAck();
+          void refreshAck();
           writeNav({ side: "read" });
         }
       } else {
@@ -3404,8 +3406,8 @@
         }
         renderCart(out.data);
         setCartOpen(true);
-        refreshAck();
-        refreshActioned();
+        void refreshAck();
+        void refreshActioned();
         var skipped = (out.data && (out.data.skipped_actioned || 0)) || 0;
         var staged = (out.data && out.data.count) || 0;
         if (opts.fromPanel) {
@@ -3583,10 +3585,10 @@
             ackJob.last = body.job;
             showAckJob(body.job);
             updateAckJobButtons(body.job, ackCountNow());
-            refreshActioned();
+            void refreshActioned();
             if (body.job.status !== "applying") {
               stopAckJobPoll();
-              refreshAck().then(function () {
+              void refreshAck().then(function () {
                 resolve(body.job);
               });
             }
@@ -3675,9 +3677,9 @@
         }
         renderAck(out.data);
         setAckOpen(true);
-        refreshAckJob((out.data && out.data.count) || 0);
-        refreshCart();
-        refreshActioned();
+        void refreshAckJob((out.data && out.data.count) || 0);
+        void refreshCart();
+        void refreshActioned();
         if (opts.fromPanel) {
           if (advancePreviewAfterStage()) {
             return;
@@ -3870,8 +3872,8 @@
         stepPreview(1);
       });
     }
-    refreshCart();
-    refreshAck();
+    void refreshCart();
+    void refreshAck();
     var storedSide = readNav().side;
     if (storedSide === "cart" || storedSide === "trash") {
       setCartOpen(true);
