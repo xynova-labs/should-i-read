@@ -4,9 +4,9 @@ import (
 	"context"
 	"strconv"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/pimdir"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/pimdir"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // CartRemover drops cart rows after successful trash.

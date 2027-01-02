@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xynova/should-i-read/internal/mailoverview"
+	"github.com/xynova-labs/should-i-read/internal/mailoverview"
 )
 
 func TestAttentionTiles(t *testing.T) {

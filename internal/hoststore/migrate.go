@@ -10,7 +10,7 @@ import (
 	"github.com/golang-migrate/migrate/v4/database/sqlite"
 	"github.com/golang-migrate/migrate/v4/source/iofs"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 //go:embed migrations/*.sql

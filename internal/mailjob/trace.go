@@ -45,7 +45,7 @@ func setApplyCounts(span trace.Span, spec Spec, failed, success int) {
 }
 
 func startJobSpan(ctx context.Context, name string, attrs ...attribute.KeyValue) (context.Context, trace.Span) {
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/mailjob")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/mailjob")
 	return tracer.Start(ctx, name, trace.WithAttributes(attrs...))
 }
 

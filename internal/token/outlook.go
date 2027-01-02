@@ -6,9 +6,9 @@ import (
 
 	"github.com/AzureAD/microsoft-authentication-library-for-go/apps/public"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/oauthcred"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/oauthcred"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // OutlookBroker implements Provider for Outlook IMAP XOAUTH2 via MSAL public client.

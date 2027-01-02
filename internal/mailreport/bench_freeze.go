@@ -13,8 +13,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/pimdir"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/pimdir"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const (

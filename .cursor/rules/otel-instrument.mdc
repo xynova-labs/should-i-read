@@ -16,7 +16,7 @@ LLM hops: skill `golang-quality` C15. Process Olly: `internal/cli/telemetry.go`.
 
 **CONSTRAINT:** New or changed host Go that can fail, hang, or call outbound (HTTP, Himalaya/Neverest, SQLite apply, IMAP bind) MUST start an OpenTelemetry span on that orchestration, with attributes that name the work and the ids needed to explain a miss.
 
-- MUST: `otel.Tracer("github.com/xynova/should-i-read/internal/<pkg>")`, `tracer.Start`, `defer span.End()`
+- MUST: `otel.Tracer("github.com/xynova-labs/should-i-read/internal/<pkg>")`, `tracer.Start`, `defer span.End()`
 - MUST: attributes for why/when (job id, object hash, folder, envelope id, status, model)
 - MUST: `span.RecordError(err)` and `span.SetStatus(codes.Error, ...)` on failure; named-return defers use `err =`
 - MUST NOT: ship a new fail-able loop with only a count, SQLite error column, or `tmp/delete-job-*.json`

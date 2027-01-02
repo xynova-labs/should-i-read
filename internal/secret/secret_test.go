@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	operatorconfig "github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
+	operatorconfig "github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 )
 
 func TestResolveEnvWins(t *testing.T) {

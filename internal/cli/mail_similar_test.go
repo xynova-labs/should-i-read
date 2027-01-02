@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/mailsync"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/mailsync"
 )
 
 func TestCollectClassifyStoreStatus(t *testing.T) {

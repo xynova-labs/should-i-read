@@ -10,7 +10,7 @@ import (
 	"github.com/behaviorengineering/taxonomy/pkg/harness"
 
 	"github.com/behaviorengineering/taxonomy/pkg/tags"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const (

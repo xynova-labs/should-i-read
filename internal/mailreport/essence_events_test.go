@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/hostevent"
+	"github.com/xynova-labs/should-i-read/internal/hostevent"
 )
 
 func TestPolypusEssencerPublishEssence(t *testing.T) {

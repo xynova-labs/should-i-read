@@ -9,7 +9,7 @@ import (
 	"go.opentelemetry.io/otel/trace"
 )
 
-var mailreportTracer = otel.Tracer("github.com/xynova/should-i-read/internal/mailreport")
+var mailreportTracer = otel.Tracer("github.com/xynova-labs/should-i-read/internal/mailreport")
 
 func startSeatSpan(ctx context.Context, name string, model string) (context.Context, trace.Span) {
 	attrs := []attribute.KeyValue{}

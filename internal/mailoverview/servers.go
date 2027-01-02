@@ -3,9 +3,9 @@ package mailoverview
 import (
 	"sync"
 
-	"github.com/xynova/should-i-read/internal/hostevent"
-	"github.com/xynova/should-i-read/internal/mailack"
-	"github.com/xynova/should-i-read/internal/maildelete"
+	"github.com/xynova-labs/should-i-read/internal/hostevent"
+	"github.com/xynova-labs/should-i-read/internal/mailack"
+	"github.com/xynova-labs/should-i-read/internal/maildelete"
 )
 
 // PageServer holds overview HTML, hashes, preview, sync, and events.

@@ -13,12 +13,12 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/xynova/should-i-read/internal/clui"
-	"github.com/xynova/should-i-read/internal/mailsync"
-	"github.com/xynova/should-i-read/internal/pimalaya"
-	"github.com/xynova/should-i-read/internal/polypus"
-	"github.com/xynova/should-i-read/internal/sirerr"
-	"github.com/xynova/should-i-read/internal/triage"
+	"github.com/xynova-labs/should-i-read/internal/clui"
+	"github.com/xynova-labs/should-i-read/internal/mailsync"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/polypus"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/triage"
 )
 
 func newPimCmd(opts *rootOptions, repoRoot string) *cobra.Command {

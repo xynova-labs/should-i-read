@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	operatorconfig "github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
+	operatorconfig "github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 	"golang.org/x/oauth2"
 )
 

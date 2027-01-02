@@ -9,8 +9,8 @@ import (
 
 	"golang.org/x/oauth2"
 
-	"github.com/xynova/should-i-read/internal/secret"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/secret"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // KeyGmailOAuthToken is the keyring env name for the default Gmail account token JSON.

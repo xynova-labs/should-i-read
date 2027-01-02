@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xynova/should-i-read/internal/pimdir"
+	"github.com/xynova-labs/should-i-read/internal/pimdir"
 )
 
 func TestFreezeBenchInput_deterministicChunks(t *testing.T) {

@@ -5,7 +5,7 @@ import (
 
 	"github.com/behaviorengineering/taxonomy/pkg/tags"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
 )
 
 type shapeLedger struct {

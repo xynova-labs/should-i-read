@@ -16,9 +16,9 @@ import (
 	sdktrace "go.opentelemetry.io/otel/sdk/trace"
 	"go.opentelemetry.io/otel/sdk/trace/tracetest"
 
-	"github.com/xynova/should-i-read/internal/hostevent"
-	"github.com/xynova/should-i-read/internal/pimalaya"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/hostevent"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 type holdSyncer struct {

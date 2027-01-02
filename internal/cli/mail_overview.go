@@ -12,14 +12,14 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/xynova/should-i-read/internal/clui"
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/maildelete"
-	"github.com/xynova/should-i-read/internal/mailoverview"
-	"github.com/xynova/should-i-read/internal/mailoverview/render"
-	"github.com/xynova/should-i-read/internal/pimdir"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/clui"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/maildelete"
+	"github.com/xynova-labs/should-i-read/internal/mailoverview"
+	"github.com/xynova-labs/should-i-read/internal/mailoverview/render"
+	"github.com/xynova-labs/should-i-read/internal/pimdir"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 type mailOverviewFlags struct {

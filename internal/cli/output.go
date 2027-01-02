@@ -9,8 +9,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/xynova/should-i-read/internal/pimalaya"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const envJSONOut = "SHOULD_I_READ_JSON"

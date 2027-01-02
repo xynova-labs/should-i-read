@@ -6,8 +6,8 @@ import (
 	"io"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/clui"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/clui"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 var stepTitles = map[string]string{

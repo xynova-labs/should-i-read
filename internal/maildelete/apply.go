@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/pimalaya"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // TrashDeleter runs one Himalaya message delete.

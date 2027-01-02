@@ -5,7 +5,7 @@ import (
 
 	"github.com/behaviorengineering/taxonomy/pkg/harness"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // NormalizeTaxonomyStrategy returns walk when empty and rejects unknown values.

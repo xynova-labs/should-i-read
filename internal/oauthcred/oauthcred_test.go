@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xynova/should-i-read/internal/secret"
+	"github.com/xynova-labs/should-i-read/internal/secret"
 )
 
 func TestResolveEnvWinsOverProduct(t *testing.T) {

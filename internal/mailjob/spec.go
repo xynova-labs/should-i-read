@@ -1,6 +1,6 @@
 package mailjob
 
-import "github.com/xynova/should-i-read/internal/hoststore"
+import "github.com/xynova-labs/should-i-read/internal/hoststore"
 
 // Kind identifies the leaf mailbox action for an apply job.
 type Kind string

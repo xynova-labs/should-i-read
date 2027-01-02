@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
 )
 
 type recordingPage struct {

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xynova/should-i-read/internal/polypus"
+	"github.com/xynova-labs/should-i-read/internal/polypus"
 )
 
 func clearBenchKnobEnv(t *testing.T) {

@@ -6,7 +6,7 @@ import (
 	"os/signal"
 	"path/filepath"
 
-	"github.com/xynova/should-i-read/internal/cli"
+	"github.com/xynova-labs/should-i-read/internal/cli"
 )
 
 func main() {

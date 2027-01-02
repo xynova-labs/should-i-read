@@ -6,7 +6,7 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // systemBrowser opens URLs with the OS default handler.

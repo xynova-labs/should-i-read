@@ -4,11 +4,11 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/clui"
-	"github.com/xynova/should-i-read/internal/configure"
-	"github.com/xynova/should-i-read/internal/mailsync"
-	"github.com/xynova/should-i-read/internal/polypus"
-	"github.com/xynova/should-i-read/internal/setup"
+	"github.com/xynova-labs/should-i-read/internal/clui"
+	"github.com/xynova-labs/should-i-read/internal/configure"
+	"github.com/xynova-labs/should-i-read/internal/mailsync"
+	"github.com/xynova-labs/should-i-read/internal/polypus"
+	"github.com/xynova-labs/should-i-read/internal/setup"
 )
 
 func formatPolypusHealth(h *polypus.HealthResult, classifyChecked bool) string {

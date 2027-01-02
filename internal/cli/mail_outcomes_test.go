@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
 )
 
 func TestMailOutcomesExportHelp(t *testing.T) {

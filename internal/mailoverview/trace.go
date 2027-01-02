@@ -10,7 +10,7 @@ import (
 )
 
 func startGuessSpan(ctx context.Context, name, model string) (context.Context, trace.Span) {
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/mailoverview")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/mailoverview")
 	return tracer.Start(ctx, name,
 		trace.WithAttributes(
 			attribute.String("polypus.model", model),
@@ -19,7 +19,7 @@ func startGuessSpan(ctx context.Context, name, model string) (context.Context, t
 }
 
 func startCartAddSpan(ctx context.Context) (context.Context, trace.Span) {
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/mailoverview")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/mailoverview")
 	return tracer.Start(ctx, "mailoverview.AddCart")
 }
 
@@ -35,7 +35,7 @@ func setCartAddCounts(span trace.Span, requested, kept, movedFromAck int) {
 }
 
 func startAfterSyncSpan(ctx context.Context, runID string) (context.Context, trace.Span) {
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/mailoverview")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/mailoverview")
 	return tracer.Start(ctx, "mailoverview.AfterSync",
 		trace.WithAttributes(
 			attribute.String("sync.run_id", runID),
@@ -44,7 +44,7 @@ func startAfterSyncSpan(ctx context.Context, runID string) (context.Context, tra
 }
 
 func startSyncSpan(ctx context.Context, runID, account string, excludes []string) (context.Context, trace.Span) {
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/mailoverview")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/mailoverview")
 	return tracer.Start(ctx, "mailoverview.RunSync",
 		trace.WithAttributes(
 			attribute.String("sync.run_id", runID),
@@ -56,7 +56,7 @@ func startSyncSpan(ctx context.Context, runID, account string, excludes []string
 }
 
 func startPreviewSpan(ctx context.Context, objectHash string) (context.Context, trace.Span) {
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/mailoverview")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/mailoverview")
 	return tracer.Start(ctx, "mailoverview.MessagePreview",
 		trace.WithAttributes(
 			attribute.String("preview.object_hash", objectHash),

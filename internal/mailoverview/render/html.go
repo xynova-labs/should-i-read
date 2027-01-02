@@ -8,8 +8,8 @@ import (
 	"html/template"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/mailoverview"
-	"github.com/xynova/should-i-read/internal/mailoverview/svg"
+	"github.com/xynova-labs/should-i-read/internal/mailoverview"
+	"github.com/xynova-labs/should-i-read/internal/mailoverview/svg"
 )
 
 //go:embed templates/overview.css

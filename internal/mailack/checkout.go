@@ -3,8 +3,8 @@ package mailack
 import (
 	"context"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // Checkout snapshots a nonempty ack cart into a job, clears the cart, then

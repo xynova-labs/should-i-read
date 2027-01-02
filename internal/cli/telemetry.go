@@ -7,8 +7,8 @@ import (
 	"github.com/behaviorengineering/olly/pkg/olly"
 	"go.opentelemetry.io/otel"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 var otelLife *ollicli.Lifecycle

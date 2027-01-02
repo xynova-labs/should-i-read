@@ -6,10 +6,10 @@ import (
 	"path/filepath"
 	"testing"
 
-	operatorconfig "github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
+	operatorconfig "github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 func TestSetupMissingEmail(t *testing.T) {

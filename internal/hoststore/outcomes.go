@@ -6,7 +6,7 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // Outcome codes stored in message_outcomes.

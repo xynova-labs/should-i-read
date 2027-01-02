@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/pimdir"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/pimdir"
 )
 
 type fakePim struct {

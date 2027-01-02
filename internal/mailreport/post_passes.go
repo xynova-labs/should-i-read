@@ -5,7 +5,7 @@ import (
 
 	"github.com/behaviorengineering/taxonomy/pkg/tags"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
 )
 
 // PostPasses is tag, cluster, attention, and worth-read after Operate persist.

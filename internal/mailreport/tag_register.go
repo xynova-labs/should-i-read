@@ -5,8 +5,8 @@ import (
 
 	"github.com/behaviorengineering/taxonomy/pkg/tags"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // RegenerateTagRegister scans complete classify rows and writes the operator register file.

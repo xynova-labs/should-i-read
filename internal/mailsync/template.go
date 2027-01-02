@@ -6,7 +6,7 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const accountTOML = `# Mail sync account written by should-i-read configure.

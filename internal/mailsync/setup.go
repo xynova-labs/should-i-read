@@ -7,9 +7,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/sirerr"
-	"github.com/xynova/should-i-read/internal/token"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/token"
 )
 
 const waitingOnMailboxLogin = "mailbox_login"

@@ -8,7 +8,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/xynova/should-i-read/internal/mailreport"
+	"github.com/xynova-labs/should-i-read/internal/mailreport"
 )
 
 var errPimdirMissing = errors.New("pimdir.db not found")

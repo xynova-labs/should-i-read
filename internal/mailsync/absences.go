@@ -9,11 +9,11 @@ import (
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/xynova/should-i-read/internal/hostevent"
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/pimalaya"
-	"github.com/xynova/should-i-read/internal/pimdir"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/hostevent"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/pimdir"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // Engine is Neverest sync with an optional --accept-absences retry.
@@ -59,7 +59,7 @@ func (r *AbsenceRunner) Sync(ctx context.Context, account string, excludeCollect
 		return nil, sirerr.New(sirerr.CodeInvalid, op, "missing deadline")
 	}
 
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/mailsync")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/mailsync")
 	ctx, span := tracer.Start(ctx, "mailsync.AbsenceRunner.Sync",
 		trace.WithAttributes(
 			attribute.String("sync.account", strings.TrimSpace(account)),

@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/polypus"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/polypus"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 func checkCtx(t *testing.T) context.Context {

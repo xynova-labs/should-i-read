@@ -5,11 +5,11 @@ import (
 	"os"
 	"strings"
 
-	operatorconfig "github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
+	operatorconfig "github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 	"gopkg.in/yaml.v3"
 
-	"github.com/xynova/should-i-read/internal/secret"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/secret"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const (
@@ -74,7 +74,7 @@ func ResolveTelemetryOTLPEndpoint(flagPath string) (string, error) {
 	const op = "config.ResolveTelemetryOTLPEndpoint"
 	explicitOTEL := firstNonEmptyEnv(envOTELTracesEndpoint, envOTELEndpoint)
 	explicitOTLP := strings.TrimSpace(os.Getenv(envPolypusOTLP))
-	if err := operatorconfig.ApplyEnvDefaults(Options(flagPath)); err != nil {
+	if err := operatorconfig.ApplyEnvDefaults(Options(flagPath).EnvDefaults); err != nil {
 		return "", sirerr.Wrap(err, sirerr.CodeFailed, op, "apply env defaults")
 	}
 	yamlBase, yamlOTLP := peelPolypusYAML(flagPath)

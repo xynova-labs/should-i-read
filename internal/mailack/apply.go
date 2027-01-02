@@ -3,7 +3,7 @@ package mailack
 import (
 	"context"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // ApplyAsync starts apply in the background (HTTP 202 path).

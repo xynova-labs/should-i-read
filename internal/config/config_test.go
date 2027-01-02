@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	operatorconfig "github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
+	operatorconfig "github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 )
 
 func TestExpandString(t *testing.T) {

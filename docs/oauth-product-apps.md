@@ -43,8 +43,8 @@ Inspect redacted status: `./bin/should-i-read config show` or configure summary.
 
 ```bash
 go build -ldflags "\
-  -X github.com/xynova/should-i-read/internal/oauthcred.ProductGmailClientID=... \
-  -X github.com/xynova/should-i-read/internal/oauthcred.ProductOutlookClientID=..." \
+  -X github.com/xynova-labs/should-i-read/internal/oauthcred.ProductGmailClientID=... \
+  -X github.com/xynova-labs/should-i-read/internal/oauthcred.ProductOutlookClientID=..." \
   -o bin/should-i-read ./cmd/should-i-read
 ```
 

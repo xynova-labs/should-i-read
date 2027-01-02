@@ -3,8 +3,8 @@ package maildelete
 import (
 	"context"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // Checkout snapshots a nonempty cart into a deletion job, clears the cart, then

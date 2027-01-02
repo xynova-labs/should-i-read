@@ -3,8 +3,8 @@ package mailoverview
 import (
 	"context"
 
-	"github.com/xynova/should-i-read/internal/pimalaya"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // PageReplacer swaps served overview HTML after a post-sync rebuild.

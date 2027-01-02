@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	operatorconfig "github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
+	operatorconfig "github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 )
 
 func TestDerivePolypusOTLPEndpoint(t *testing.T) {
@@ -72,7 +72,7 @@ func TestOTLPUsesPlaintextGRPC(t *testing.T) {
 func TestOptionsDerivesPolypusOTLP(t *testing.T) {
 	t.Setenv(envPolypusBaseURL, "https://polypus.manticore-powan.ts.net")
 	t.Setenv(envPolypusOTLP, "")
-	if err := operatorconfig.ApplyEnvDefaults(Options("")); err != nil {
+	if err := operatorconfig.ApplyEnvDefaults(Options("").EnvDefaults); err != nil {
 		t.Fatal(err)
 	}
 	got := os.Getenv(envPolypusOTLP)

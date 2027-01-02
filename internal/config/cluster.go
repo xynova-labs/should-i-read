@@ -3,7 +3,7 @@ package config
 import (
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const defaultClusterMinCosine = 0.80

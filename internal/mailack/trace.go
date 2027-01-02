@@ -21,7 +21,7 @@ func setAckJobID(span trace.Span, jobID string) {
 }
 
 func startAckSpan(ctx context.Context, name string, attrs ...attribute.KeyValue) (context.Context, trace.Span) {
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/mailack")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/mailack")
 	return tracer.Start(ctx, name, trace.WithAttributes(attrs...))
 }
 

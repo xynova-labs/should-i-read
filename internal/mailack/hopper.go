@@ -3,10 +3,10 @@ package mailack
 import (
 	"context"
 
-	"github.com/xynova/should-i-read/internal/maildelete"
-	"github.com/xynova/should-i-read/internal/mailjob"
-	"github.com/xynova/should-i-read/internal/pimalaya"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/maildelete"
+	"github.com/xynova-labs/should-i-read/internal/mailjob"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 type seenHopper struct {

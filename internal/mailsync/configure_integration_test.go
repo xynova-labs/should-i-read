@@ -7,11 +7,11 @@ import (
 	"testing"
 	"time"
 
-	operatorconfig "github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
+	operatorconfig "github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 	"golang.org/x/oauth2"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/token"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/token"
 )
 
 func TestConfigureWritesTomlAndPatchesYAML(t *testing.T) {

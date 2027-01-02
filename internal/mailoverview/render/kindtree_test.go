@@ -3,7 +3,7 @@ package render
 import (
 	"testing"
 
-	"github.com/xynova/should-i-read/internal/mailoverview"
+	"github.com/xynova-labs/should-i-read/internal/mailoverview"
 )
 
 func TestBuildKindTree_nestsSortsAndOpensBusiest(t *testing.T) {
