@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"path/filepath"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 func roSQLiteDSN(dbPath string) string {

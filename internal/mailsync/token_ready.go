@@ -3,7 +3,7 @@ package mailsync
 import (
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/token"
+	"github.com/xynova-labs/should-i-read/internal/token"
 )
 
 func oauthTokenReady(provider Provider, account string) bool {

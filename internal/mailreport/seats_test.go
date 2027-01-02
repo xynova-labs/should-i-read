@@ -16,7 +16,7 @@ import (
 	"github.com/behaviorengineering/taxonomy/pkg/catalog"
 	"github.com/behaviorengineering/taxonomy/pkg/harness"
 
-	"github.com/xynova/should-i-read/internal/polypus"
+	"github.com/xynova-labs/should-i-read/internal/polypus"
 )
 
 func judgeKey(choice string) string {

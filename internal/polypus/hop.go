@@ -14,7 +14,7 @@ import (
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const (
@@ -36,7 +36,7 @@ func requireDeadline(ctx context.Context, op string) error {
 }
 
 func hopSpan(ctx context.Context, name, model, route string) (context.Context, trace.Span) {
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/polypus")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/polypus")
 	attrs := []attribute.KeyValue{
 		attribute.String("http.route", route),
 	}

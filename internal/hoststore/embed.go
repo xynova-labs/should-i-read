@@ -10,7 +10,7 @@ import (
 
 	"github.com/behaviorengineering/strop/pkg/embed"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const maxSimilarK = 50

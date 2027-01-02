@@ -7,13 +7,13 @@ import (
 	"strconv"
 	"strings"
 
-	operatorconfig "github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
 	"github.com/behaviorengineering/taxonomy/pkg/harness"
+	operatorconfig "github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 	"gopkg.in/yaml.v3"
 
-	"github.com/xynova/should-i-read/internal/oauthcred"
-	"github.com/xynova/should-i-read/internal/secret"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/oauthcred"
+	"github.com/xynova-labs/should-i-read/internal/secret"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const (
@@ -275,7 +275,7 @@ func load(repoRoot, overridePath string, kr operatorconfig.Keyring) (Config, err
 	if err := ResolveHostSecrets(file.Secrets, kr); err != nil {
 		return Config{}, sirerr.Wrap(err, sirerr.CodeFailed, op, "resolve secrets")
 	}
-	if err := operatorconfig.ApplyEnvDefaults(opts); err != nil {
+	if err := operatorconfig.ApplyEnvDefaults(opts.EnvDefaults); err != nil {
 		return Config{}, sirerr.Wrap(err, sirerr.CodeFailed, op, "apply env defaults")
 	}
 

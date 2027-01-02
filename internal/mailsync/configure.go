@@ -6,9 +6,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/pimalaya"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // ConfigureError carries a partial result when configure wrote files but a later step failed.

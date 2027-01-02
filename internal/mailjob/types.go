@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
 )
 
 // Item is one applyable job row, independent of ack vs trash tables.

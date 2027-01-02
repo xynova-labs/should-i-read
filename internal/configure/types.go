@@ -1,7 +1,7 @@
 package configure
 
 import (
-	"github.com/xynova/should-i-read/internal/mailsync"
+	"github.com/xynova-labs/should-i-read/internal/mailsync"
 )
 
 const (

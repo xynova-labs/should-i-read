@@ -8,12 +8,12 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/xynova/should-i-read/internal/clui"
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/mailsync"
-	"github.com/xynova/should-i-read/internal/pimdir"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/clui"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/mailsync"
+	"github.com/xynova-labs/should-i-read/internal/pimdir"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const hostStoreOpTimeout = 30 * time.Second

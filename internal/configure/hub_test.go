@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/xynova/should-i-read/internal/mailsync"
+	"github.com/xynova-labs/should-i-read/internal/mailsync"
 )
 
 type stubHubPrompter struct {

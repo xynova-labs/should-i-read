@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // AuthorSource records how the classify author chat model id was chosen.

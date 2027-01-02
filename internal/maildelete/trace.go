@@ -21,7 +21,7 @@ func setDeleteJobID(span trace.Span, jobID string) {
 }
 
 func startDeleteSpan(ctx context.Context, name string, attrs ...attribute.KeyValue) (context.Context, trace.Span) {
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/maildelete")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/maildelete")
 	return tracer.Start(ctx, name, trace.WithAttributes(attrs...))
 }
 

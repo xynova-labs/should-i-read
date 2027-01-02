@@ -5,7 +5,7 @@ import (
 
 	"github.com/behaviorengineering/taxonomy/pkg/harness"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // formatRowError stores a stable code prefix for report rows while keeping the full message.

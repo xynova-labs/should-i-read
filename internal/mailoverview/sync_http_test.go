@@ -9,10 +9,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/mailack"
-	"github.com/xynova/should-i-read/internal/pimdir"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/mailack"
+	"github.com/xynova-labs/should-i-read/internal/pimdir"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 func testSyncServer(t *testing.T, runner MailSyncer) (*httptest.Server, *SyncController) {

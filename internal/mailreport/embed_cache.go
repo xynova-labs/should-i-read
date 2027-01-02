@@ -10,8 +10,8 @@ import (
 
 	"github.com/behaviorengineering/taxonomy/pkg/harness"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // CachingEmbedderConfig configures a memoizing harness.Embedder.

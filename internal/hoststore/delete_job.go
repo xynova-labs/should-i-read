@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // DeleteJobConfirmToken is the required confirm string for trash-at-source apply.

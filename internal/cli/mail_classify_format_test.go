@@ -5,7 +5,7 @@ import (
 	"testing"
 
 	"github.com/behaviorengineering/taxonomy/pkg/tags"
-	"github.com/xynova/should-i-read/internal/mailreport"
+	"github.com/xynova-labs/should-i-read/internal/mailreport"
 )
 
 func TestFormatClassifyArtifactShapeConfirmed(t *testing.T) {

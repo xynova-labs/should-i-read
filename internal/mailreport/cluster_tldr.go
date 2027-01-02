@@ -7,9 +7,9 @@ import (
 
 	"github.com/behaviorengineering/strop/pkg/openaibatch"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/polypus"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/polypus"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const tldrSystemPrompt = "Summarize these inbox messages in one sentence. Report only. Do not advise deleting, moving, or marking mail."

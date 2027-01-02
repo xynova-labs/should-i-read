@@ -3,7 +3,7 @@ package setup
 import (
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // ValidateGmailClientID checks a Google OAuth client id shape without logging it.

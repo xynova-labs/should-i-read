@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xynova/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/config"
 )
 
 func TestOutlookMSALCacheKey(t *testing.T) {

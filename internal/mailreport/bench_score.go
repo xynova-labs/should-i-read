@@ -8,7 +8,7 @@ import (
 	"time"
 
 	"github.com/behaviorengineering/taxonomy/pkg/catalog"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // BenchLabel is one human-scored message in the benchmark subset.

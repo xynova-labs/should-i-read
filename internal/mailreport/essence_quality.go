@@ -7,8 +7,8 @@ import (
 
 	"github.com/behaviorengineering/taxonomy/pkg/harness"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // MeasureDescriptionCosine embeds email body text and Essence ABOUT, then returns cosine similarity.

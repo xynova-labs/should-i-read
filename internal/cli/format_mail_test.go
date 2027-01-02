@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/xynova/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
 )
 
 func TestFormatSyncReport_fixture(t *testing.T) {

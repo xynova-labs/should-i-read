@@ -43,7 +43,7 @@ MUST NOT tell operators to run bare `neverest` or add `~/.cargo/bin` to PATH for
 1. [`.cursor/rules/architecture.mdc`](.cursor/rules/architecture.mdc) (always-on: Polypus-only AI, host Go)
 2. [`.cursor/rules/otel-instrument.mdc`](.cursor/rules/otel-instrument.mdc) (always-on: span fail-able host Go while writing it)
 3. [`.cursor/skills/operator-config/SKILL.md`](.cursor/skills/operator-config/SKILL.md) (XDG config + secrets pattern)
-4. [`github.com/behaviorengineering/operatorconfig`](https://github.com/xynova-engineering/operatorconfig) via [`internal/config`](internal/config) and [`internal/secret`](internal/secret) (env → keyring → optional SOPS; `secrets:` list in config drives load-time resolve, same pattern as polypus-local / Polypus `serve`)
+4. [`github.com/xynova-engineering/operatorconfig`](https://github.com/xynova-engineering/operatorconfig) via [`internal/config`](internal/config) and [`internal/secret`](internal/secret) (env → keyring → optional SOPS; `secrets:` list in config drives load-time resolve, same pattern as polypus-local / Polypus `serve`)
 5. [`docs/pimalaya-setup.md`](docs/pimalaya-setup.md) (operator path: mail sync, pim, token brokers)
 6. [`.agents/skills/should-i-read-operator/SKILL.md`](.agents/skills/should-i-read-operator/SKILL.md) (init, configure hub, polypus check)
 7. [`.agents/skills/host-classify-store/SKILL.md`](.agents/skills/host-classify-store/SKILL.md) (classify ledger) and [`.agents/skills/hoststore-sqlite/SKILL.md`](.agents/skills/hoststore-sqlite/SKILL.md) (modernc + golang-migrate)
@@ -57,7 +57,7 @@ MUST NOT tell operators to run bare `neverest` or add `~/.cargo/bin` to PATH for
 
 Canonical operator skill lives under `.agents/`. After clone or pull, run `go tool task wire-ai-copilots` (or [`scripts/wire-cursor-skills.sh`](scripts/wire-cursor-skills.sh)). Human notes: [`docs/ai-copilots-setup.md`](docs/ai-copilots-setup.md). Agents may also execute [`.agents/BOOTSTRAP.md`](.agents/BOOTSTRAP.md) in **wire mode** (phases 0 → 2 → 3).
 
-For operatorconfig library skills, resolve the module with `go list -m -f '{{.Dir}}' github.com/behaviorengineering/operatorconfig` and follow the `AGENTS.md` there (same as [polypus-local](https://gitlab.com/xynova/polypus-local) AGENTS).
+For operatorconfig library skills, resolve the module with `go list -m -f '{{.Dir}}' github.com/xynova-engineering/operatorconfig` and follow the `AGENTS.md` there (same as [polypus-local](https://gitlab.com/xynova/polypus-local) AGENTS).
 
 MUST keep Cursor links pointing at this repo's `.agents/` tree.
 MUST NOT copy skill bodies into `.cursor/skills/` unless symlinks fail and the user approves.

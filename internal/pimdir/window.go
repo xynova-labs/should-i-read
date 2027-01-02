@@ -4,7 +4,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const dateLayout = "2006-01-02"

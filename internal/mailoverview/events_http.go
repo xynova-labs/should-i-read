@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/hostevent"
+	"github.com/xynova-labs/should-i-read/internal/hostevent"
 
 	"go.opentelemetry.io/otel"
 	"go.opentelemetry.io/otel/attribute"
@@ -37,7 +37,7 @@ func (s *eventsHTTP) serveEvents(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, "missing request context", http.StatusInternalServerError)
 		return
 	}
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/mailoverview")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/mailoverview")
 	ctx, span := tracer.Start(ctx, "mailoverview.serveEvents")
 	defer span.End()
 	span.SetAttributes(attribute.String("http.route", "/events"))

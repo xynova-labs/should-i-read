@@ -8,7 +8,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/xynova/should-i-read/internal/mailoverview"
+	"github.com/xynova-labs/should-i-read/internal/mailoverview"
 )
 
 // visibleActionRows is how many grouped rows a list shows before "Show more".

@@ -6,7 +6,7 @@ import (
 	"github.com/behaviorengineering/strop/pkg/dspy/factory"
 	"github.com/behaviorengineering/taxonomy/pkg/harness"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 type stropEmbedSeat struct {

@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 func (r *Runner) refreshBindings(ctx context.Context, jobID string, items []Item) error {

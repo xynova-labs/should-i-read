@@ -4,8 +4,8 @@ import (
 	"context"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // MergeClusters assigns clusters globally, reuses TLDR from slice clusters or store, then persists.

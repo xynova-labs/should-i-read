@@ -3,7 +3,7 @@ version: "3"
 vars:
   VERSION: '{{.VERSION | default "dev"}}'
   BIN: ./bin/should-i-read{{exeExt}}
-  LDFLAGS: '-X github.com/xynova/should-i-read/internal/cli.Version={{.VERSION}}'
+  LDFLAGS: '-X github.com/xynova-labs/should-i-read/internal/cli.Version={{.VERSION}}'
   # xterm-256 indices; override with OPERATOR_CLI_THEME_ACCENT / OPERATOR_CLI_THEME_MARK.
   THEME_ACCENT: '{{.OPERATOR_CLI_THEME_ACCENT | default "42"}}'
   THEME_MARK: '{{.OPERATOR_CLI_THEME_MARK | default "214"}}'

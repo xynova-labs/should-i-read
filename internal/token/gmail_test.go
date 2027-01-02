@@ -8,7 +8,7 @@ import (
 
 	"golang.org/x/oauth2"
 
-	"github.com/xynova/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/config"
 )
 
 func TestGmailAccessTokenRefreshPersists(t *testing.T) {

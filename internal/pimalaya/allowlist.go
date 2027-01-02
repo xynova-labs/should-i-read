@@ -3,7 +3,7 @@ package pimalaya
 import (
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // Allowed basenames for exec (v1 architecture allow-list).

@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/behaviorengineering/taxonomy/pkg/harness"
-	"github.com/xynova/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
 )
 
 func worthReadRunner(t *testing.T, st *hoststore.Store) *Runner {

@@ -8,8 +8,8 @@ import (
 	stropdspy "github.com/behaviorengineering/strop/pkg/dspy"
 	"github.com/behaviorengineering/strop/pkg/dspy/factory"
 
-	"github.com/xynova/should-i-read/internal/polypus"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/polypus"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // polypusEmbedHopTimeout is the homelab Polypus embed hop default (timeouts.embed)

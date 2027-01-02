@@ -10,7 +10,7 @@ import (
 	"github.com/behaviorengineering/strop/pkg/integrity"
 	"github.com/behaviorengineering/taxonomy/pkg/harness"
 
-	"github.com/xynova/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/config"
 )
 
 func TestSemanticRestartPhase_aboutLowRestartsWhy(t *testing.T) {

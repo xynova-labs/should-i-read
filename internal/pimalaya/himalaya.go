@@ -5,8 +5,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // Himalaya wraps himalaya message operations.

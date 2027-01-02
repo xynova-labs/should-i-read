@@ -5,7 +5,7 @@ import (
 
 	"github.com/behaviorengineering/taxonomy/pkg/catalog"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // syncRowPathFromCatalog fills row.Path from the resolved leaf when attach breadcrumb

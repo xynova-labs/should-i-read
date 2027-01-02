@@ -6,7 +6,7 @@ import (
 
 	"github.com/behaviorengineering/taxonomy/pkg/catalog"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // EnsureCatalog copies seed to catalogPath when catalogPath is missing.

@@ -6,9 +6,9 @@ import (
 
 	"golang.org/x/oauth2"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/oauthcred"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/oauthcred"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // GmailBroker implements Provider for Gmail IMAP XOAUTH2.

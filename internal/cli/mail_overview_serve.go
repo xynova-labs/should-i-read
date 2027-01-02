@@ -18,18 +18,18 @@ import (
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/xynova/should-i-read/internal/clui"
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/hostevent"
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/mailack"
-	"github.com/xynova/should-i-read/internal/maildelete"
-	"github.com/xynova/should-i-read/internal/mailoverview"
-	"github.com/xynova/should-i-read/internal/mailsync"
-	"github.com/xynova/should-i-read/internal/pimalaya"
-	"github.com/xynova/should-i-read/internal/pimdir"
-	"github.com/xynova/should-i-read/internal/polypus"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/clui"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/hostevent"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/mailack"
+	"github.com/xynova-labs/should-i-read/internal/maildelete"
+	"github.com/xynova-labs/should-i-read/internal/mailoverview"
+	"github.com/xynova-labs/should-i-read/internal/mailsync"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/pimdir"
+	"github.com/xynova-labs/should-i-read/internal/polypus"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const overviewServeShutdownTimeout = 10 * time.Second
@@ -295,7 +295,7 @@ func shutdownOverviewHTTP(srv *http.Server, applyCancel, serveCancel context.Can
 	}
 	shutdownCtx, cancel := context.WithTimeout(context.Background(), overviewServeShutdownTimeout)
 	defer cancel()
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/cli")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/cli")
 	ctx, span := tracer.Start(shutdownCtx, "cli.mail.overview.serve.shutdown",
 		trace.WithAttributes(attribute.String("http.addr", srv.Addr)),
 	)

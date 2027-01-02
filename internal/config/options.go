@@ -4,9 +4,9 @@ import (
 	"os"
 	"strings"
 
-	operatorconfig "github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
+	operatorconfig "github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 
-	"github.com/xynova/should-i-read/internal/oauthcred"
+	"github.com/xynova-labs/should-i-read/internal/oauthcred"
 )
 
 // Options builds operatorconfig.Options for this host (no Secrets until load time).
@@ -18,8 +18,8 @@ func Options(flagPath string) operatorconfig.Options {
 		Filename:       "config.yaml",
 		EnvDefaults: []operatorconfig.EnvDefault{
 			{Env: envPolypusBaseURL, Value: defaultPolypusBaseURL},
-			{Env: envPolypusOTLP, Derive: func() (string, error) {
-				return DerivePolypusOTLPEndpoint(os.Getenv(envPolypusBaseURL)), nil
+			{Env: envPolypusOTLP, Derive: func() string {
+				return DerivePolypusOTLPEndpoint(os.Getenv(envPolypusBaseURL))
 			}},
 		},
 	}

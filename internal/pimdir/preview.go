@@ -1,7 +1,7 @@
 package pimdir
 
 import (
-	"github.com/xynova/should-i-read/internal/mailtext"
+	"github.com/xynova-labs/should-i-read/internal/mailtext"
 )
 
 const defaultPreviewMaxBytes = 8192

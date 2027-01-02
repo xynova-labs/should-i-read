@@ -6,7 +6,7 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const himalayaPimdirTOML = `# Himalaya pimdir account written by should-i-read configure.

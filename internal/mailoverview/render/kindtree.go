@@ -5,7 +5,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/mailoverview"
+	"github.com/xynova-labs/should-i-read/internal/mailoverview"
 )
 
 // Kind tree folding: each branch shows at most kindTreeMaxShown children, and

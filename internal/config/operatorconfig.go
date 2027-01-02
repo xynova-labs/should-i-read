@@ -6,10 +6,10 @@ import (
 	"os"
 	"strings"
 
-	operatorconfig "github.com/behaviorengineering/operatorconfig/pkg/operatorconfig"
+	operatorconfig "github.com/xynova-engineering/operatorconfig/pkg/operatorconfig"
 	"gopkg.in/yaml.v3"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // ResolveHostSecrets fills env from keyring/SOPS for secrets declared in config.yaml.

@@ -11,10 +11,10 @@ import (
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/hostevent"
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/hostevent"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const (
@@ -47,7 +47,7 @@ func PrepareRunner(ctx context.Context, cfg config.Config, opts PrepareOpts) (ru
 	if now.IsZero() {
 		return nil, sirerr.New(sirerr.CodeInvalid, op, "now is required")
 	}
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/mailreport")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/mailreport")
 	ctx, span := tracer.Start(ctx, "mailreport.PrepareRunner",
 		trace.WithAttributes(
 			attribute.String("taxonomy.strategy", cfg.Taxonomy.Strategy),

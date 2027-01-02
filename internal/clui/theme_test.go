@@ -3,7 +3,7 @@ package clui_test
 import (
 	"testing"
 
-	"github.com/xynova/should-i-read/internal/clui"
+	"github.com/xynova-labs/should-i-read/internal/clui"
 )
 
 func TestThemeAccentFromEnv(t *testing.T) {

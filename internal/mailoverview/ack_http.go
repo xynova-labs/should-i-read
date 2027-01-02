@@ -9,10 +9,10 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
-	"github.com/xynova/should-i-read/internal/mailack"
-	"github.com/xynova/should-i-read/internal/maildelete"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/mailack"
+	"github.com/xynova-labs/should-i-read/internal/maildelete"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 type ackJSONItem struct {

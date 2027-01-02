@@ -12,8 +12,8 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/secret"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/secret"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 const (
@@ -27,7 +27,7 @@ const (
 
 // Product-owned defaults may be set at release with -ldflags, for example:
 //
-//	-X github.com/xynova/should-i-read/internal/oauthcred.ProductGmailClientID=...
+//	-X github.com/xynova-labs/should-i-read/internal/oauthcred.ProductGmailClientID=...
 //
 // Source builds leave these empty so operators use setup / Keychain / env.
 var (

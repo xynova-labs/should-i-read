@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // AckJobConfirmToken is the required confirm string for seen-at-source apply.

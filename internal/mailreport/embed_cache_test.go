@@ -6,7 +6,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/xynova/should-i-read/internal/hoststore"
+	"github.com/xynova-labs/should-i-read/internal/hoststore"
 )
 
 type countingEmbedder struct {

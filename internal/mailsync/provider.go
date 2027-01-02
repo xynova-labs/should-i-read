@@ -3,7 +3,7 @@ package mailsync
 import (
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // Provider is a supported mail sync OAuth provider.

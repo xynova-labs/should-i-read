@@ -7,7 +7,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/xynova/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/config"
 )
 
 func TestSkipTelemetryForCmd_mailReadiness(t *testing.T) {

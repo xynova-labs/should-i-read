@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/xynova/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/config"
 )
 
 func TestCollectSnapshotNoHostConfig(t *testing.T) {

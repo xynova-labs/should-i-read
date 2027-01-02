@@ -7,8 +7,8 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/xynova/should-i-read/internal/mailsync"
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/mailsync"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 func newMailCmd(opts *rootOptions, repoRoot string) *cobra.Command {

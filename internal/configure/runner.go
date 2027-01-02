@@ -8,13 +8,13 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/xynova/should-i-read/internal/config"
-	"github.com/xynova/should-i-read/internal/mailsync"
-	"github.com/xynova/should-i-read/internal/oauthcred"
-	"github.com/xynova/should-i-read/internal/pimalaya"
-	"github.com/xynova/should-i-read/internal/setup"
-	"github.com/xynova/should-i-read/internal/sirerr"
-	"github.com/xynova/should-i-read/internal/token"
+	"github.com/xynova-labs/should-i-read/internal/config"
+	"github.com/xynova-labs/should-i-read/internal/mailsync"
+	"github.com/xynova-labs/should-i-read/internal/oauthcred"
+	"github.com/xynova-labs/should-i-read/internal/pimalaya"
+	"github.com/xynova-labs/should-i-read/internal/setup"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/token"
 )
 
 // Hooks injects dependencies for tests.

@@ -22,7 +22,7 @@ import (
 	"go.opentelemetry.io/otel/codes"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/xynova/should-i-read/internal/sirerr"
+	"github.com/xynova-labs/should-i-read/internal/sirerr"
 )
 
 // Result is decoded JSON stdout from a Pimalaya CLI when --json is used.
@@ -124,7 +124,7 @@ func (r *Runner) RunJSON(ctx context.Context, args ...string) (*Result, error) {
 		return nil, sirerr.New(sirerr.CodeInvalid, op, "missing deadline")
 	}
 
-	tracer := otel.Tracer("github.com/xynova/should-i-read/internal/pimalaya")
+	tracer := otel.Tracer("github.com/xynova-labs/should-i-read/internal/pimalaya")
 	ctx, span := tracer.Start(ctx, "pimalaya.RunJSON",
 		trace.WithAttributes(
 			attribute.String("pimalaya.binary", r.Bin),
