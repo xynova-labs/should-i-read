@@ -1,6 +1,6 @@
 # AI copilots and Cursor skill wiring
 
-Canonical operator content lives under [`.agents/`](../.agents/). Cursor and Codex read it themselves. Claude Code finds each skill through a link in [`.claude/skills/`](../.claude/skills/).
+Canonical operator content lives under [`.agents/`](../.agents/). Cursor and Codex read it themselves. Claude Code finds each skill through a link in `.claude/skills/` that each computer makes for itself. Git doesn't track those links.
 
 ## After clone or pull
 

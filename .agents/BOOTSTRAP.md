@@ -2,7 +2,7 @@
 
 **Audience:** Any AI agent (Cursor, GitHub Copilot, Claude Code, Codex) in this host workspace.
 
-**Goal:** Link the optional strop skills, and keep the older Cursor links current. Cursor and Codex read `.agents/skills` themselves, and the links for Claude Code are committed.
+**Goal:** Link the optional strop skills, and keep the older Cursor links current. Cursor and Codex read `.agents/skills` themselves, and each computer makes its own links for Claude Code in `.claude/skills`, which git doesn't track.
 MUST NOT copy skill bodies unless symlinks or junctions fail and the user approves copy fallback.
 
 **Module path:** `github.com/xynova/should-i-read`
